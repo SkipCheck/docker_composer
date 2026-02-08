@@ -1,0 +1,12 @@
+spring:
+  cloud:
+    config:
+      enabled: true
+      fail-fast: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://admin:admin123@discovery-service:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
